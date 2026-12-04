@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17132d">
+  <meta name="description" content="A little time capsule of the conversations, chaos and memories shared by Vedant and Anjali.">
+  <title>Our Little Universe — Wrapped</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <div class="app-topbar">
+      <div class="brand"><span class="brand-mark">✳</span> OUR LITTLE UNIVERSE</div>
+      <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound effects">♫</button>
+    </div>
+
+    <div class="progress-track" id="progressTrack" aria-label="Story progress"></div>
+
+    <section class="story" id="story" aria-live="polite">
+      <div class="slide active" data-slide="0">
+        <div class="cover-orbit orbit-one"></div>
+        <div class="cover-orbit orbit-two"></div>
+        <div class="cover-star star-one">✦</div>
+        <div class="cover-star star-two">✧</div>
+        <div class="cover-content">
+          <p class="eyebrow">A VERY UNOFFICIAL RECAP</p>
+          <div class="cover-symbol">✳</div>
+          <h1>VEDANT<br><span>&</span><br>ANJALI</h1>
+          <p class="cover-subtitle">A year of messages, madness<br>and a million little moments.</p>
+          <div class="cover-pill">OCT 2025 — SEP 2026</div>
+          <button class="start-button" data-next>LET'S REWIND <span>→</span></button>
+        </div>
+        <p class="swipe-hint">TAP OR SWIPE TO BEGIN</p>
+      </div>
+
+      <div class="slide" data-slide="1">
+        <div class="slide-inner center">
+          <p class="eyebrow">FIRST, THE BIG PICTURE</p>
+          <p class="huge-number count-up" data-count="57787">0</p>
+          <h2>messages.</h2>
+          <p class="large-copy">Fifty-seven thousand, seven hundred and eighty-seven little notifications that said… well, a lot.</p>
+          <div class="stat-sticker">THAT'S A LOT OF TYPING.</div>
+          <p class="tiny-note">Across WhatsApp and Google Chat, up to 25 September 2026.</p>
+        </div>
+        <span class="floating-shape shape-a">✦</span>
+        <span class="floating-shape shape-b">✳</span>
+      </div>
+
+      <div class="slide" data-slide="2">
+        <div class="slide-inner">
+          <p class="eyebrow">THE MESSAGE DEPARTMENT</p>
+          <h2>Two people.<br><span class="accent-text">One very busy chat.</span></h2>
+          <div class="duo-stats">
+            <div class="person-stat vedant-card">
+              <div class="avatar">V</div>
+              <p class="person-name">VEDANT</p>
+              <p class="person-number count-up" data-count="35806">0</p>
+              <p class="person-caption">messages sent</p>
+              <div class="bar"><span style="width:62%"></span></div>
+              <p class="percentage">62%</p>
+            </div>
+            <div class="person-stat anjali-card">
+              <div class="avatar">A</div>
+              <p class="person-name">ANJALI</p>
+              <p class="person-number count-up" data-count="21981">0</p>
+              <p class="person-caption">messages sent</p>
+              <div class="bar"><span style="width:38%"></span></div>
+              <p class="percentage">38%</p>
+            </div>
+          </div>
+          <p class="bottom-note">Vedant took the typing trophy. Anjali still contributed a whole 21,981 messages. Respect.</p>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="3">
+        <div class="slide-inner center">
+          <p class="eyebrow">THE CALENDAR WAS NOT READY</p>
+          <h2>You made time<br>for <span class="accent-text">this.</span></h2>
+          <div class="calendar-number count-up" data-count="216">0</div>
+          <p class="large-copy">days with messages in the archive.</p>
+          <div class="mini-stat-row">
+            <div><strong>354</strong><span>days in the story window</span></div>
+            <div><strong>267</strong><span>messages per active day, on average</span></div>
+          </div>
+          <p class="tiny-note">The archive begins on 7 October 2025. The recap ends on 25 September 2026.</p>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="4">
+        <div class="slide-inner">
+          <p class="eyebrow">THE CHAT HAD PEAK HOURS</p>
+          <h2>Some days were<br><span class="accent-text">built different.</span></h2>
+          <p class="section-intro">Your busiest days, ranked by message volume.</p>
+          <div class="day-list">
+            <div class="day-row"><span class="rank">01</span><div class="day-info"><strong>13 December 2025</strong><div class="day-bar"><i style="width:100%"></i></div></div><b>1,818</b></div>
+            <div class="day-row"><span class="rank">02</span><div class="day-info"><strong>14 December 2025</strong><div class="day-bar"><i style="width:85%"></i></div></div><b>1,541</b></div>
+            <div class="day-row"><span class="rank">03</span><div class="day-info"><strong>15 December 2025</strong><div class="day-bar"><i style="width:76%"></i></div></div><b>1,386</b></div>
+            <div class="day-row"><span class="rank">04</span><div class="day-info"><strong>10 July 2026</strong><div class="day-bar"><i style="width:75%"></i></div></div><b>1,363</b></div>
+            <div class="day-row"><span class="rank">05</span><div class="day-info"><strong>19 December 2025</strong><div class="day-bar"><i style="width:61%"></i></div></div><b>1,103</b></div>
+          </div>
+          <div class="fun-callout">December and July really said: no such thing as a short conversation.</div>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="5">
+        <div class="slide-inner">
+          <p class="eyebrow">THE MONTHLY MOOD</p>
+          <h2>Two months<br>went <span class="accent-text">absolutely wild.</span></h2>
+          <div class="month-chart" id="monthChart">
+            <div class="month-col"><div class="month-bar" style="height:20%"></div><span>OCT</span><small>2.9k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:18%"></div><span>NOV</span><small>2.6k</small></div>
+            <div class="month-col highlight"><div class="month-bar" style="height:100%"></div><span>DEC</span><small>14.5k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:33%"></div><span>JAN</span><small>4.8k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:12%"></div><span>FEB</span><small>1.8k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:6%"></div><span>MAR</span><small>0.9k</small></div>
+            <div class="month-col"><div class="month-bar zero"></div><span>APR</span><small>0</small></div>
+            <div class="month-col"><div class="month-bar" style="height:4%"></div><span>MAY</span><small>0.6k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:21%"></div><span>JUN</span><small>3.0k</small></div>
+            <div class="month-col highlight"><div class="month-bar" style="height:99%"></div><span>JUL</span><small>14.4k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:67%"></div><span>AUG</span><small>9.7k</small></div>
+            <div class="month-col"><div class="month-bar" style="height:19%"></div><span>SEP</span><small>2.7k</small></div>
+          </div>
+          <div class="chart-legend"><span>● DECEMBER 2025</span><span>● JULY 2026</span></div>
+          <p class="bottom-note">December: 14,459 messages. July: 14,417. A difference of just 42 messages. The competition was REAL.</p>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="6">
+        <div class="slide-inner">
+          <p class="eyebrow">A FEW RECURRING THEMES</p>
+          <h2>The unofficial<br><span class="accent-text">chat awards.</span></h2>
+          <div class="award-grid">
+            <div class="award-card pink"><span class="award-icon">♡</span><strong>184</strong><span>love-you declarations</span></div>
+            <div class="award-card yellow"><span class="award-icon">☀</span><strong>96</strong><span>good mornings</span></div>
+            <div class="award-card blue"><span class="award-icon">☾</span><strong>264</strong><span>good nights</span></div>
+            <div class="award-card green"><span class="award-icon">✧</span><strong>466</strong><span>compliment-related messages</span></div>
+            <div class="award-card lavender"><span class="award-icon">?</span><strong>6,952</strong><span>messages with a question mark</span></div>
+            <div class="award-card orange"><span class="award-icon">↗</span><strong>722</strong><span>links shared</span></div>
+          </div>
+          <p class="tiny-note">These are archive keyword-pattern counts, not a measurement of how anyone felt.</p>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="7">
+        <div class="slide-inner center">
+          <p class="eyebrow">THE SCIENCE OF SAYING IT MORE</p>
+          <h2>When one universe<br>wasn't <span class="accent-text">enough.</span></h2>
+          <div class="chat-stack">
+            <div class="chat-bubble received">love youu moreeeeeee than the atoms in the universe :)<small>ANJALI</small></div>
+            <div class="chat-bubble sent">Love you more than the atoms in the multiverse<small>VEDANT</small></div>
+          </div>
+          <div class="atom-decoration">⚛</div>
+          <p class="large-copy">A perfectly reasonable escalation. Obviously.</p>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="8">
+        <div class="slide-inner">
+          <p class="eyebrow">THE LITTLE THINGS</p>
+          <h2>It was never<br>just <span class="accent-text">the numbers.</span></h2>
+          <div class="memory-cards">
+            <div class="memory-card memory-one"><span class="memory-emoji">🌻</span><div><small>THE EVERYDAY EDITION</small><strong>Good mornings, good nights, and checking in.</strong></div></div>
+            <div class="memory-card memory-two"><span class="memory-emoji">🎭</span><div><small>THE DRAMA DEPARTMENT</small><strong>Dramebaaz. Seekhaya kisne?</strong></div></div>
+            <div class="memory-card memory-three"><span class="memory-emoji">🐕</span><div><small>THE SIDE QUESTS</small><strong>Dogs, stories, random questions, and everything in between.</strong></div></div>
+            <div class="memory-card memory-four"><span class="memory-emoji">🎶</span><div><small>THE SOUNDTRACK</small><strong>That girl in red song you imagined as your theme song.</strong></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="9">
+        <div class="slide-inner center">
+          <p class="eyebrow">A LITTLE TIME TRAVEL</p>
+          <h2>The <span class="accent-text">highlight reel.</span></h2>
+          <div class="timeline">
+            <div class="timeline-item"><span class="timeline-dot"></span><small>07 OCT 2025</small><strong>The archive begins.</strong><p>The first chapter of the WhatsApp story.</p></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><small>13 NOV 2025</small><strong>Back in the conversation.</strong><p>“We can finally talk. Like peacefully.”</p></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><small>15 DEC 2025</small><strong>The multiverse entered the chat.</strong><p>One universe of atoms simply wasn't enough.</p></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><small>10 JUL 2026</small><strong>Future plans, already.</strong><p>A birthday website was being thought about way ahead of time.</p></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><small>25 SEP 2026</small><strong>The last page of this archive.</strong><p>A final exchange, with two very specific nicknames.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="10">
+        <div class="slide-inner center">
+          <p class="eyebrow">THE MOST IMPORTANT AWARD</p>
+          <div class="trophy">✦</div>
+          <h2>Best recurring<br><span class="accent-text">characters.</span></h2>
+          <div class="character-pair">
+            <div class="character"><div class="character-circle v-circle">V</div><strong>VEDANT</strong><span>Professional over-texter</span></div>
+            <div class="character"><div class="character-circle a-circle">A</div><strong>ANJALI</strong><span>Certified chaos contributor</span></div>
+          </div>
+          <p class="large-copy">No ranking. No competition. Just two people who made a lot of memories.</p>
+        </div>
+      </div>
+
+      <div class="slide" data-slide="11">
+        <div class="slide-inner center final-slide">
+          <div class="final-sparkle">✦</div>
+          <p class="eyebrow">AND THAT'S A WRAP</p>
+          <h2>The chat ended.<br><span class="final-accent">The memories<br>didn't...</span></h2>
+          <div class="final-divider"></div>
+          <p class="final-copy">57,787 messages.<br>A whole lot of little moments.<br>A story worth remembering.</p>
+          <div class="final-nicknames">
+            <span>pattagobi</span><span>✳</span><span>patootie</span>
+          </div>
+          <p class="final-date">25 SEPTEMBER 2026 · 6:31 PM</p>
+          <button class="replay-button" id="replayButton">↻ REPLAY THE STORY</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-controls">
+      <button class="nav-button" id="prevButton" aria-label="Previous slide">←</button>
+      <span id="slideCounter">01 / 12</span>
+      <button class="nav-button next-nav" id="nextButton" aria-label="Next slide">→</button>
+    </div>
+    <div class="bottom-hint">USE THE ARROWS OR SWIPE</div>
+  </main>
+  <div class="confetti-layer" id="confettiLayer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
